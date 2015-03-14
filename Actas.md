@@ -1,5 +1,6 @@
 ## Reunión 3 - 11/03/2015
 **Apuntes sobre la entrega 1:**
+
 *Es mala práctica copiar-pegar texto.
 *Utilizar diagramas simples y claros, con tamaño de letra visible.
 *Utilizar la wiki de github para hospedar la documentación interna del proyecto y las actas de las reuniones.
