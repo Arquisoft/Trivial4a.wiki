@@ -5,15 +5,19 @@
 * Esquema de la arquitectura.
 * Puesta en común de las interfaces del proyecto para el desarrollo de pruebas.
 * Diagrama de clases definido.
+
 Código del proyecto
 * Jorge Sierra Miranda
 * David Sariego Fernández
+
 Pruebas del proyecto
 * Santiago Marqués Rivera
 * Miguel Fernández Fuentes
+
 Manual de usuario y navegación
 * Pablo Romero Martin
 * Angel
+
 Documentación
 * Cristina Montes Rubio
 * Lucia Sánchez Díaz
