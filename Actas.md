@@ -1,4 +1,31 @@
-## Reunión 1 - 25/02/2015 12:05
+## Reunión 3 - 11/03/2015
+**Apuntes sobre la entrega 1:**
+*Es mala práctica copiar-pegar texto.
+*Utilizar diagramas simples y claros, con tamaño de letra visible.
+*Utilizar la wiki de github para hospedar la documentación interna del proyecto y las actas de las reuniones.
+*Explicar como arrancar la aplicación en el manual de usuario.
+*Arreglo de pruebas.
+
+## Reunión 2 - 04/03/2015
+Se encuentran presentes en esta reunión:
+* Lucía Sánchez
+* Jorge Sierra Miranda
+* Ángel Rodríguez Bobes
+* Santiago Marqués
+* Cristina Montes Rubio
+* David Sariego fernández
+* Pablo Romero Martín
+
+*Se concretaron últimos detalles sobre la documentación.
+*Se sube en nombre de miguel el archivo con la primera entrega de la práctica.
+
+Asignación de trabajos:
+*Interfaz gráfica: Ángel Rodríguez Bobes Santiago Marqués.
+*Lógico: Jorge Sierra Miranda y David Sariego Fernández.
+*Base de datos: Cristina Montes Rubio y Lucía Sánchez.
+*Documentación y Manual de Usuario: Pablo Romero Martín y Miguel Fernández Fuentes.
+
+## Reunión 1 - 25/02/2015
 * División del grupo en minigrupos de 2 personas con motivo de desarrollar tareas concretas del proyecto.
 * Exposición de posibles arquitecturas y formas de trabajo.
 * Debates acerca de las tecnologías a usar.
