@@ -1,5 +1,7 @@
 # Trivial4a
 La wiki de Trivial4a recoge información relativa al proyecto y a su desarrollo.
+# Web
+
 ## Autores
 * Lucía Sánchez
 * Jorge Sierra Miranda
@@ -9,4 +11,4 @@ La wiki de Trivial4a recoge información relativa al proyecto y a su desarrollo.
 * Miguel Fernández Fuentes
 * David Sariego fernández
 ## Actas
-//TODO poner enlace a actas en la wiki
+[Enlace a actas.](actas)
