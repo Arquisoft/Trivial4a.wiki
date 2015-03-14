@@ -1,11 +1,11 @@
 ## Reunión 3 - 11/03/2015
 **Apuntes sobre la entrega 1:**
 
-*Es mala práctica copiar-pegar texto.
-*Utilizar diagramas simples y claros, con tamaño de letra visible.
-*Utilizar la wiki de github para hospedar la documentación interna del proyecto y las actas de las reuniones.
-*Explicar como arrancar la aplicación en el manual de usuario.
-*Arreglo de pruebas.
+* Es mala práctica copiar-pegar texto.
+* Utilizar diagramas simples y claros, con tamaño de letra visible.
+* Utilizar la wiki de github para hospedar la documentación interna del proyecto y las actas de las reuniones.
+* Explicar como arrancar la aplicación en el manual de usuario.
+* Arreglo de pruebas.
 
 ## Reunión 2 - 04/03/2015
 Se encuentran presentes en esta reunión:
