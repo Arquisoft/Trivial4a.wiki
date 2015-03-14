@@ -10,5 +10,10 @@ La wiki de Trivial4a recoge información relativa al proyecto y a su desarrollo.
 * Cristina Montes Rubio
 * Miguel Fernández Fuentes
 * David Sariego fernández
+
 ## Actas
 [Enlace a actas.](actas)
+
+## Reporte de errores
+Para el reporte de errores usad el [sistema de incidencias de GitHub](incidencias).
+
