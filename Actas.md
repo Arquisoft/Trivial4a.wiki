@@ -9,6 +9,7 @@ Se encuentran presentes en esta reunión:
 * Cristina Montes Rubio
 * David Sariego fernández
 * Pablo Romero Martín
+* Miguel Fernández Fuentes
 
 **Problemas con git**
 * Experimentamos problemas con las ramas del git, nos hemos reunido para discutir su solución.
@@ -27,6 +28,7 @@ Se encuentran presentes en esta reunión:
 * Cristina Montes Rubio
 * David Sariego fernández
 * Pablo Romero Martín
+* Miguel Fernández Fuentes
 
 **Apuntes sobre la entrega 1:**
 * Es mala práctica copiar-pegar texto.
