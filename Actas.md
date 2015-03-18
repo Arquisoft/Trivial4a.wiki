@@ -1,6 +1,34 @@
-## Reunión 3 - 11/03/2015
-**Apuntes sobre la entrega 1:**
 
+##Reunión 4 - 18-03/2015
+
+Se encuentran presentes en esta reunión:
+* Lucía Sánchez
+* Jorge Sierra Miranda
+* Ángel Rodríguez Bobes
+* Santiago Marqués
+* Cristina Montes Rubio
+* David Sariego fernández
+* Pablo Romero Martín
+
+**Problemas con git**
+* Experimentamos problemas con las ramas del git, nos hemos reunido para discutir su solución.
+* Se ha retocado la documentación del proyecto.
+* Se ha discutido sobre la API de la entrega 2.
+* Se ha diseñado la interfaz gráfica.
+* MongoDB ha sido añadido al sistema de integración continua de pruebas. 
+
+## Reunión 3 - 11/03/2015
+
+Se encuentran presentes en esta reunión:
+* Lucía Sánchez
+* Jorge Sierra Miranda
+* Ángel Rodríguez Bobes
+* Santiago Marqués
+* Cristina Montes Rubio
+* David Sariego fernández
+* Pablo Romero Martín
+
+**Apuntes sobre la entrega 1:**
 * Es mala práctica copiar-pegar texto.
 * Utilizar diagramas simples y claros, con tamaño de letra visible.
 * Utilizar la wiki de github para hospedar la documentación interna del proyecto y las actas de las reuniones.
