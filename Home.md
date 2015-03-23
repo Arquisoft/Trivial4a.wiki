@@ -2,7 +2,7 @@
 La wiki de Trivial4a recoge información relativa al proyecto y a su desarrollo.
 
 # Web
-[Enlace](http://arquisoft.github.io/Trivial4a/).
+Visita la página web de nuestro proyecto haciendo click [aquí](http://arquisoft.github.io/Trivial4a/).
 
 ## Autores
 * Lucía Sánchez
