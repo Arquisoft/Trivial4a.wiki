@@ -12,6 +12,7 @@ Visita la página web de nuestro proyecto haciendo [click aquí](http://arquisof
 * Cristina Montes Rubio
 * Miguel Fernández Fuentes
 * David Sariego fernández
+* Pablo Manuel Romero Martín
 
 ## Actas
 [Enlace a actas.](actas)
