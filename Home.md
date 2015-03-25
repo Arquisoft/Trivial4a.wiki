@@ -5,7 +5,7 @@ La wiki de Trivial4a recoge información relativa al proyecto y a su desarrollo.
 Visita la página web de nuestro proyecto haciendo [click aquí](http://arquisoft.github.io/Trivial4a/).
 
 # MongoLab
-Accede a la página de MongoLab de nuestro proyecto haciendo [click aquí]( mongodb://<dbuser>:<dbpassword>@ds035027.mongolab.com:35027/trivial4a).
+Accede a la página de MongoLab de nuestro proyecto haciendo [click aquí](mongodb://<dbuser>:crismonrub<dbpassword>@ds035027.mongolab.com:35027/trivial4a).
 
 ## Autores
 * Lucía Sánchez
