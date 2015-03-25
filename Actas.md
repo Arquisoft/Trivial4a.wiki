@@ -63,10 +63,13 @@ Se encuentran presentes en esta reunión:
 * Cristina Montes Rubio
 * David Sariego fernández
 * Pablo Romero Martín
+
 **----------------------------------------------------**
 * Se concretaron últimos detalles sobre la documentación.
 * Se sube en nombre de miguel el archivo con la primera entrega de la práctica.
+
 **----------------------------------------------------**
+
 **Asignación de trabajos:**
 * Interfaz gráfica: Ángel Rodríguez Bobes Santiago Marqués.
 * Lógico: Jorge Sierra Miranda y David Sariego Fernández.
@@ -81,15 +84,15 @@ Se encuentran presentes en esta reunión:
 * Puesta en común de las interfaces del proyecto para el desarrollo de pruebas.
 * Diagrama de clases definido.
 
-Código del proyecto
+*Código del proyecto*
 * Jorge Sierra Miranda
 * David Sariego Fernández
 
-Pruebas del proyecto
+*Pruebas del proyecto*
 * Santiago Marqués Rivera
 * Miguel Fernández Fuentes
 
-Manual de usuario y navegación
+*Manual de usuario y navegación*
 * Pablo Romero Martin
 * Angel
 
