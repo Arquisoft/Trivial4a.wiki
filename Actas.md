@@ -11,11 +11,10 @@ Se encuentran presentes en esta reunión:
 * Miguel Fernández Fuentes
 
 **Automejora**
-
-*Aclarados todos los objetivos de esta parte del proyecto, así como la metodología de trabajo a seguir.
-*Expuestos todos los problemas encontrados a la hora de desarrollar la anterior entrega, y aprender de ellos.
-*Planificados tiempos de entrega de los distintos módulos.
-*Compartir experiencias de cada uno con cada una de las herramientas utilizadas para mejorar la eficiencia de los compañeros al utilizarlas.
+* Aclarados todos los objetivos de esta parte del proyecto, así como la metodología de trabajo a seguir.
+* Expuestos todos los problemas encontrados a la hora de desarrollar la anterior entrega, y aprender de ellos.
+* Planificados tiempos de entrega de los distintos módulos.
+* Compartir experiencias de cada uno con cada una de las herramientas utilizadas para mejorar la eficiencia de los compañeros al utilizarlas.
 
 ##Reunión 4 - 18-03/2015
 
