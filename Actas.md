@@ -16,6 +16,8 @@ Se encuentran presentes en esta reunión:
 * Planificados tiempos de entrega de los distintos módulos.
 * Compartir experiencias de cada uno con cada una de las herramientas utilizadas para mejorar la eficiencia de los compañeros al utilizarlas.
 
+Creada una cuenta en mongoLab, para poder alojar la base de datos de manera online.
+
 ## Reunión 4 - 18-03/2015
 
 Se encuentran presentes en esta reunión:
