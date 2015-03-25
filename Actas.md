@@ -1,4 +1,4 @@
-##Reunión 5 - 25-03/2015
+## Reunión 5 - 25-03/2015
 
 Se encuentran presentes en esta reunión:
 * Lucía Sánchez
@@ -16,7 +16,7 @@ Se encuentran presentes en esta reunión:
 * Planificados tiempos de entrega de los distintos módulos.
 * Compartir experiencias de cada uno con cada una de las herramientas utilizadas para mejorar la eficiencia de los compañeros al utilizarlas.
 
-##Reunión 4 - 18-03/2015
+## Reunión 4 - 18-03/2015
 
 Se encuentran presentes en esta reunión:
 * Lucía Sánchez
@@ -96,6 +96,6 @@ Se encuentran presentes en esta reunión:
 * Pablo Romero Martin
 * Angel
 
-Documentación
+*Documentación*
 * Cristina Montes Rubio
 * Lucia Sánchez Díaz
