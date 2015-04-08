@@ -1,3 +1,16 @@
+## Reunión 6 - 8/04/2015
+
+**Revisión documentación**
+
+Terminar la documentación y rellenar todos los huecos que faltan.
+
+**Nueva asignación trabajos**
+
+*Documentación*
+*Jorge Sierra Miranda
+*
+
+
 ## Reunión 5 - 25-03/2015
 
 Se encuentran presentes en esta reunión:
